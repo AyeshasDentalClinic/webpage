@@ -99,6 +99,10 @@ section{padding:var(--pad) var(--gut)}
 .grid article{position:relative;isolation:isolate;overflow:clip;background:#fff;border-radius:22px;padding:30px 28px 34px;transition:transform .4s var(--ease),opacity .7s}
 .grid article::before{content:"";position:absolute;z-index:-1;width:64px;height:64px;left:24px;top:26px;border-radius:50%;background:var(--navy);transform:scale(0);transition:transform .6s var(--ease)}
 .grid i{display:block;width:56px;height:56px;margin-bottom:26px;background:var(--red);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;transition:background .3s}
+.grid .more{background:var(--red);color:#fff;border-radius:22px;padding:30px 28px;text-decoration:none;display:flex;flex-direction:column}
+.grid .more h3,.grid .more p{color:#fff}
+.grid .more b{margin-top:auto;padding-top:20px;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.grid .more:hover{background:var(--red-dark)}
 .grid h3,.grid p{transition:color .3s}
 .grid p{margin-top:10px;color:var(--soft)}
 @media(hover:hover){
